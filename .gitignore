@@ -1,0 +1,26 @@
+# VCS build outputs
+simv
+simv.daidir/
+csrc/
+ucli.key
+DVEfiles/
+*.vpd
+*.fsdb
+*.vdb
+*.key
+*.tmp
+*.svf
+*.so
+*.o
+*.a
+*.out
+*.jou
+*.ses
+*.tcl
+*.kdb
+verdiLog/
+
+# OS/editor junk
+*~
+*.swp
+.DS_Store

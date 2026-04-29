@@ -1,0 +1,223 @@
+Command: /home/st5/HW4/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  Apr 29 15:48 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : Enable +all dumping.
+*Verdi* : End of traversing.
+=== HW4 program test start ===
+[0][GEN] Generated 50 transactions
+[50][DRV][WR] i=0 addr=0xd7b9 data_in=0x6c exp=0x6c
+[150][DRV][WR] i=1 addr=0x6b6b data_in=0xa1 exp=0x1a1
+[250][DRV][WR] i=2 addr=0x4349 data_in=0xc8 exp=0x1c8
+[350][DRV][WR] i=3 addr=0x7ab4 data_in=0x17 exp=0x17
+[450][DRV][WR] i=4 addr=0xd921 data_in=0xdc exp=0x1dc
+[550][DRV][WR] i=5 addr=0x72da data_in=0x22 exp=0x22
+[650][DRV][WR] i=6 addr=0x3f70 data_in=0x65 exp=0x65
+[750][DRV][WR] i=7 addr=0x4b5e data_in=0xb5 exp=0x1b5
+[850][DRV][WR] i=8 addr=0x3aa6 data_in=0x62 exp=0x162
+[950][DRV][WR] i=9 addr=0x2d29 data_in=0xee exp=0xee
+[1050][DRV][WR] i=10 addr=0xe90b data_in=0xf8 exp=0x1f8
+[1150][DRV][WR] i=11 addr=0xb2c6 data_in=0x19 exp=0x119
+[1250][DRV][WR] i=12 addr=0x9b1b data_in=0x57 exp=0x157
+[1350][DRV][WR] i=13 addr=0x4e4 data_in=0xc5 exp=0xc5
+[1450][DRV][WR] i=14 addr=0xa17d data_in=0x7a exp=0x17a
+[1550][DRV][WR] i=15 addr=0x9368 data_in=0xe4 exp=0xe4
+[1650][DRV][WR] i=16 addr=0x14ef data_in=0xae exp=0x1ae
+[1750][DRV][WR] i=17 addr=0xb4b9 data_in=0x2 exp=0x102
+[1850][DRV][WR] i=18 addr=0xc8e8 data_in=0x78 exp=0x78
+[1950][DRV][WR] i=19 addr=0x13d4 data_in=0xd8 exp=0xd8
+[2050][DRV][WR] i=20 addr=0x6f82 data_in=0x0 exp=0x0
+[2150][DRV][WR] i=21 addr=0xf182 data_in=0xba exp=0x1ba
+[2250][DRV][WR] i=22 addr=0x64ab data_in=0x69 exp=0x69
+[2350][DRV][WR] i=23 addr=0x40c5 data_in=0xe8 exp=0xe8
+[2450][DRV][WR] i=24 addr=0x9700 data_in=0x55 exp=0x55
+[2550][DRV][WR] i=25 addr=0x17e6 data_in=0xd5 exp=0x1d5
+[2650][DRV][WR] i=26 addr=0x8a2 data_in=0xa8 exp=0x1a8
+[2750][DRV][WR] i=27 addr=0xdd72 data_in=0xbf exp=0x1bf
+[2850][DRV][WR] i=28 addr=0x302 data_in=0x44 exp=0x44
+[2950][DRV][WR] i=29 addr=0x2647 data_in=0xe9 exp=0x1e9
+[3050][DRV][WR] i=30 addr=0xffcc data_in=0x77 exp=0x77
+[3150][DRV][WR] i=31 addr=0xc6c6 data_in=0x7d exp=0x7d
+[3250][DRV][WR] i=32 addr=0x6734 data_in=0x58 exp=0x158
+[3350][DRV][WR] i=33 addr=0x74af data_in=0xf exp=0xf
+[3450][DRV][WR] i=34 addr=0x8184 data_in=0xef exp=0x1ef
+[3550][DRV][WR] i=35 addr=0x6623 data_in=0x3e exp=0x13e
+[3650][DRV][WR] i=36 addr=0x88e1 data_in=0x30 exp=0x30
+[3750][DRV][WR] i=37 addr=0xba57 data_in=0x44 exp=0x44
+[3850][DRV][WR] i=38 addr=0xd7dc data_in=0xb4 exp=0xb4
+[3950][DRV][WR] i=39 addr=0xb527 data_in=0x95 exp=0x95
+[4050][DRV][WR] i=40 addr=0x2aa6 data_in=0x4c exp=0x14c
+[4150][DRV][WR] i=41 addr=0x2397 data_in=0xa4 exp=0x1a4
+[4250][DRV][WR] i=42 addr=0xd7fc data_in=0x89 exp=0x189
+[4350][DRV][WR] i=43 addr=0x9c29 data_in=0xba exp=0x1ba
+[4450][DRV][WR] i=44 addr=0xd458 data_in=0xd3 exp=0x1d3
+[4550][DRV][WR] i=45 addr=0xa910 data_in=0x15 exp=0x115
+[4650][DRV][WR] i=46 addr=0x46d7 data_in=0x3f exp=0x3f
+[4750][DRV][WR] i=47 addr=0xfe68 data_in=0x4e exp=0x4e
+[4850][DRV][WR] i=48 addr=0xd8f5 data_in=0xa2 exp=0x1a2
+[4950][DRV][WR] i=49 addr=0x9033 data_in=0x1e exp=0x1e
+[5150][DRV][RD] i=0 addr=0xd7b9 exp=0x6c
+[5250][DRV][RD] i=1 addr=0x6b6b exp=0x1a1
+[5350][DRV][RD] i=2 addr=0x4349 exp=0x1c8
+[5350][TR] data_out=0x6c
+[5450][DRV][RD] i=3 addr=0x7ab4 exp=0x17
+[5450][TR] data_out=0x1a1
+[5550][DRV][RD] i=4 addr=0xd921 exp=0x1dc
+[5550][TR] data_out=0x1c8
+[5650][DRV][RD] i=5 addr=0x72da exp=0x22
+[5650][TR] data_out=0x17
+[5750][DRV][RD] i=6 addr=0x3f70 exp=0x65
+[5750][TR] data_out=0x1dc
+[5850][DRV][RD] i=7 addr=0x4b5e exp=0x1b5
+[5850][TR] data_out=0x22
+[5950][DRV][RD] i=8 addr=0x3aa6 exp=0x162
+[5950][TR] data_out=0x65
+[6050][DRV][RD] i=9 addr=0x2d29 exp=0xee
+[6050][TR] data_out=0x1b5
+[6150][DRV][RD] i=10 addr=0xe90b exp=0x1f8
+[6150][TR] data_out=0x162
+[6250][DRV][RD] i=11 addr=0xb2c6 exp=0x119
+[6250][TR] data_out=0xee
+[6350][DRV][RD] i=12 addr=0x9b1b exp=0x157
+[6350][TR] data_out=0x1f8
+[6450][DRV][RD] i=13 addr=0x4e4 exp=0xc5
+[6450][TR] data_out=0x119
+[6550][DRV][RD] i=14 addr=0xa17d exp=0x17a
+[6550][TR] data_out=0x157
+[6650][DRV][RD] i=15 addr=0x9368 exp=0xe4
+[6650][TR] data_out=0xc5
+[6750][DRV][RD] i=16 addr=0x14ef exp=0x1ae
+[6750][TR] data_out=0x17a
+[6850][DRV][RD] i=17 addr=0xb4b9 exp=0x102
+[6850][TR] data_out=0xe4
+[6950][DRV][RD] i=18 addr=0xc8e8 exp=0x78
+[6950][TR] data_out=0x1ae
+[7050][DRV][RD] i=19 addr=0x13d4 exp=0xd8
+[7050][TR] data_out=0x102
+[7150][DRV][RD] i=20 addr=0x6f82 exp=0x0
+[7150][TR] data_out=0x78
+[7250][DRV][RD] i=21 addr=0xf182 exp=0x1ba
+[7250][TR] data_out=0xd8
+[7350][DRV][RD] i=22 addr=0x64ab exp=0x69
+[7350][TR] data_out=0x0
+[7450][DRV][RD] i=23 addr=0x40c5 exp=0xe8
+[7450][TR] data_out=0x1ba
+[7550][DRV][RD] i=24 addr=0x9700 exp=0x55
+[7550][TR] data_out=0x69
+[7650][DRV][RD] i=25 addr=0x17e6 exp=0x1d5
+[7650][TR] data_out=0xe8
+[7750][DRV][RD] i=26 addr=0x8a2 exp=0x1a8
+[7750][TR] data_out=0x55
+[7850][DRV][RD] i=27 addr=0xdd72 exp=0x1bf
+[7850][TR] data_out=0x1d5
+[7950][DRV][RD] i=28 addr=0x302 exp=0x44
+[7950][TR] data_out=0x1a8
+[8050][DRV][RD] i=29 addr=0x2647 exp=0x1e9
+[8050][TR] data_out=0x1bf
+[8150][DRV][RD] i=30 addr=0xffcc exp=0x77
+[8150][TR] data_out=0x44
+[8250][DRV][RD] i=31 addr=0xc6c6 exp=0x7d
+[8250][TR] data_out=0x1e9
+[8350][DRV][RD] i=32 addr=0x6734 exp=0x158
+[8350][TR] data_out=0x77
+[8450][DRV][RD] i=33 addr=0x74af exp=0xf
+[8450][TR] data_out=0x7d
+[8550][DRV][RD] i=34 addr=0x8184 exp=0x1ef
+[8550][TR] data_out=0x158
+[8650][DRV][RD] i=35 addr=0x6623 exp=0x13e
+[8650][TR] data_out=0xf
+[8750][DRV][RD] i=36 addr=0x88e1 exp=0x30
+[8750][TR] data_out=0x1ef
+[8850][DRV][RD] i=37 addr=0xba57 exp=0x44
+[8850][TR] data_out=0x13e
+[8950][DRV][RD] i=38 addr=0xd7dc exp=0xb4
+[8950][TR] data_out=0x30
+[9050][DRV][RD] i=39 addr=0xb527 exp=0x95
+[9050][TR] data_out=0x44
+[9150][DRV][RD] i=40 addr=0x2aa6 exp=0x14c
+[9150][TR] data_out=0xb4
+[9250][DRV][RD] i=41 addr=0x2397 exp=0x1a4
+[9250][TR] data_out=0x95
+[9350][DRV][RD] i=42 addr=0xd7fc exp=0x189
+[9350][TR] data_out=0x14c
+[9450][DRV][RD] i=43 addr=0x9c29 exp=0x1ba
+[9450][TR] data_out=0x1a4
+[9550][DRV][RD] i=44 addr=0xd458 exp=0x1d3
+[9550][TR] data_out=0x189
+[9650][DRV][RD] i=45 addr=0xa910 exp=0x115
+[9650][TR] data_out=0x1ba
+[9750][DRV][RD] i=46 addr=0x46d7 exp=0x3f
+[9750][TR] data_out=0x1d3
+[9850][DRV][RD] i=47 addr=0xfe68 exp=0x4e
+[9850][TR] data_out=0x115
+[9950][DRV][RD] i=48 addr=0xd8f5 exp=0x1a2
+[9950][TR] data_out=0x3f
+[10050][DRV][RD] i=49 addr=0x9033 exp=0x1e
+[10050][TR] data_out=0x4e
+[10150][TR] data_out=0x1a2
+[10250][TR] data_out=0x1e
+[10250][MON] Collected 50 read outputs
+[10250][TR][OK ] addr=0xd7b9 exp=0x6c got=0x6c
+[10250][TR][OK ] addr=0x6b6b exp=0x1a1 got=0x1a1
+[10250][TR][OK ] addr=0x4349 exp=0x1c8 got=0x1c8
+[10250][TR][OK ] addr=0x7ab4 exp=0x17 got=0x17
+[10250][TR][OK ] addr=0xd921 exp=0x1dc got=0x1dc
+[10250][TR][OK ] addr=0x72da exp=0x22 got=0x22
+[10250][TR][OK ] addr=0x3f70 exp=0x65 got=0x65
+[10250][TR][OK ] addr=0x4b5e exp=0x1b5 got=0x1b5
+[10250][TR][OK ] addr=0x3aa6 exp=0x162 got=0x162
+[10250][TR][OK ] addr=0x2d29 exp=0xee got=0xee
+[10250][TR][OK ] addr=0xe90b exp=0x1f8 got=0x1f8
+[10250][TR][OK ] addr=0xb2c6 exp=0x119 got=0x119
+[10250][TR][OK ] addr=0x9b1b exp=0x157 got=0x157
+[10250][TR][OK ] addr=0x4e4 exp=0xc5 got=0xc5
+[10250][TR][OK ] addr=0xa17d exp=0x17a got=0x17a
+[10250][TR][OK ] addr=0x9368 exp=0xe4 got=0xe4
+[10250][TR][OK ] addr=0x14ef exp=0x1ae got=0x1ae
+[10250][TR][OK ] addr=0xb4b9 exp=0x102 got=0x102
+[10250][TR][OK ] addr=0xc8e8 exp=0x78 got=0x78
+[10250][TR][OK ] addr=0x13d4 exp=0xd8 got=0xd8
+[10250][TR][OK ] addr=0x6f82 exp=0x0 got=0x0
+[10250][TR][OK ] addr=0xf182 exp=0x1ba got=0x1ba
+[10250][TR][OK ] addr=0x64ab exp=0x69 got=0x69
+[10250][TR][OK ] addr=0x40c5 exp=0xe8 got=0xe8
+[10250][TR][OK ] addr=0x9700 exp=0x55 got=0x55
+[10250][TR][OK ] addr=0x17e6 exp=0x1d5 got=0x1d5
+[10250][TR][OK ] addr=0x8a2 exp=0x1a8 got=0x1a8
+[10250][TR][OK ] addr=0xdd72 exp=0x1bf got=0x1bf
+[10250][TR][OK ] addr=0x302 exp=0x44 got=0x44
+[10250][TR][OK ] addr=0x2647 exp=0x1e9 got=0x1e9
+[10250][TR][OK ] addr=0xffcc exp=0x77 got=0x77
+[10250][TR][OK ] addr=0xc6c6 exp=0x7d got=0x7d
+[10250][TR][OK ] addr=0x6734 exp=0x158 got=0x158
+[10250][TR][OK ] addr=0x74af exp=0xf got=0xf
+[10250][TR][OK ] addr=0x8184 exp=0x1ef got=0x1ef
+[10250][TR][OK ] addr=0x6623 exp=0x13e got=0x13e
+[10250][TR][OK ] addr=0x88e1 exp=0x30 got=0x30
+[10250][TR][OK ] addr=0xba57 exp=0x44 got=0x44
+[10250][TR][OK ] addr=0xd7dc exp=0xb4 got=0xb4
+[10250][TR][OK ] addr=0xb527 exp=0x95 got=0x95
+[10250][TR][OK ] addr=0x2aa6 exp=0x14c got=0x14c
+[10250][TR][OK ] addr=0x2397 exp=0x1a4 got=0x1a4
+[10250][TR][OK ] addr=0xd7fc exp=0x189 got=0x189
+[10250][TR][OK ] addr=0x9c29 exp=0x1ba got=0x1ba
+[10250][TR][OK ] addr=0xd458 exp=0x1d3 got=0x1d3
+[10250][TR][OK ] addr=0xa910 exp=0x115 got=0x115
+[10250][TR][OK ] addr=0x46d7 exp=0x3f got=0x3f
+[10250][TR][OK ] addr=0xfe68 exp=0x4e got=0x4e
+[10250][TR][OK ] addr=0xd8f5 exp=0x1a2 got=0x1a2
+[10250][TR][OK ] addr=0x9033 exp=0x1e got=0x1e
+[10250][TR] error=0
+TEST PASS
+$finish called from file "./verif/test_prog.sv", line 152.
+$finish at simulation time                10250
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 10250
+CPU Time:      0.360 seconds;       Data structure size:   0.0Mb
+Wed Apr 29 15:48:17 2026
